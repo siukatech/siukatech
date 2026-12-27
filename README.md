@@ -43,16 +43,16 @@ I try to group the repositories into 3 categories.
 - poc-react-backend-module ([link](https://github.com/siukatech/poc-react-backend-module))  
   A lib-project for other microservices (ms-project) to import.  
   OAuth2 is integrated for the SSO with Keycloak as the development identity provider (IdP) server.  
-  `End-to-End-Encryption` (E2EE) is also introduced in this project.  
+  ~~`End-to-End-Encryption` (E2EE)~~ `app-level-payload-encryption` (ALPE) is also introduced in this project.  
 
 
 - poc-react-backend-app-internal ([link](https://github.com/siukatech/poc-react-backend-app-internal))  
-  A ms-project imports the `react-backend-core` library which mainly focusing on the business logic and flow.  
-  OAuth2, end-to-end-encryption and others are taking care by the `react-backend-core` library.  
+  A ms-project imports the `react-backend-module` library which mainly focusing on the business logic and flow.  
+  OAuth2, end-to-end-encryption and others are taking care by the `react-backend-module` library.  
 
 
 - poc-react-backend-app-user ([link](https://github.com/siukatech/poc-react-backend-app-user))  
-  A ms-project imports the `react-backend-core` library as `user-service` to provide the permission information to other microservices.  
+  A ms-project imports the `react-backend-module` library as `user-service` to provide the permission information to other microservices.  
 
 
 - openapi-spec ([link](https://github.com/siukatech/openapi-spec))  
