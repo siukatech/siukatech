@@ -40,24 +40,18 @@ I try to group the repositories into 3 categories.
 
 #### Backend
 
-- poc-react-backend-core ([link](https://github.com/siukatech/poc-react-backend-core))  
-  A lib-project for other microservices (ms-project) to import.  
-  OAuth2 is integrated for the SSO with Keycloak as the development identity provider (IdP) server.  
-  `End-to-End-Encryption` (E2EE) is also introduced in this project.  
-
-
 - poc-react-backend-module ([link](https://github.com/siukatech/poc-react-backend-module))  
   A lib-project for other microservices (ms-project) to import.  
   OAuth2 is integrated for the SSO with Keycloak as the development identity provider (IdP) server.  
   `End-to-End-Encryption` (E2EE) is also introduced in this project.  
 
 
-- poc-react-backend-app ([link](https://github.com/siukatech/poc-react-backend-app))  
+- poc-react-backend-app-internal ([link](https://github.com/siukatech/poc-react-backend-app-internal))  
   A ms-project imports the `react-backend-core` library which mainly focusing on the business logic and flow.  
   OAuth2, end-to-end-encryption and others are taking care by the `react-backend-core` library.  
 
 
-- poc-react-backend-user ([link](https://github.com/siukatech/poc-react-backend-user))  
+- poc-react-backend-app-user ([link](https://github.com/siukatech/poc-react-backend-app-user))  
   A ms-project imports the `react-backend-core` library as `user-service` to provide the permission information to other microservices.  
 
 
@@ -111,14 +105,36 @@ I try to group the repositories into 3 categories.
 
 
 
+#### Backend (obsolete)
+
+- poc-react-backend-core ([link](https://github.com/siukatech/poc-react-backend-core))  
+  A lib-project for other microservices (ms-project) to import.  
+  OAuth2 is integrated for the SSO with Keycloak as the development identity provider (IdP) server.  
+  `End-to-End-Encryption` (E2EE) is also introduced in this project.  
+
+
+
+
 #### Frontend
 
-- poc-react-frontend-app (branch: poc-mui-material-ts) ([link](https://github.com/siukatech/poc-react-frontend-app/tree/poc-mui-material-ts))  
-  A poc to test react as `frontend` application.  
+- poc-react-frontend-core ([link](https://github.com/siukatech/poc-react-frontend-core))  
+  A lib-project for `frontend` application.  
+
+
+- poc-react-frontend-client ([link](https://github.com/siukatech/poc-react-frontend-client))  
+  A poc to test with lib-project and react as `frontend` application.  
 
 
 - poc-npm-test-package ([link](https://github.com/siukatech/poc-npm-test-package))  
   A poc of testing `npm`.  
+
+
+
+
+#### Frontend (obsolete)
+
+- poc-react-frontend-app (branch: poc-mui-material-ts) ([link](https://github.com/siukatech/poc-react-frontend-app/tree/poc-mui-material-ts))  
+  A poc to test react as `frontend` application.  
 
 
 
